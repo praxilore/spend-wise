@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+
+# Build output and caches
+.next/
+dist/
+out/
+build/
+.cache/
+.turbo/
+*.tsbuildinfo
+
+# Local data and databases
+data/
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+
+# Secrets: keep example templates
+.env
+.env.*
+!.env.example
+
+# Logs and test output
+*.log
+npm-debug.log*
+coverage/
+.nyc_output/
+
+# OS files and private keys
+.DS_Store
+Thumbs.db
+*.pem
+*.key
+*.p12
+*.pfx
